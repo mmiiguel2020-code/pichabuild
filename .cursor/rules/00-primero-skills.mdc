@@ -1,0 +1,19 @@
+---
+description: REGLA 1 — skills y herramientas primero; recitar al saludar y al cambiar de agente
+alwaysApply: true
+---
+
+# REGLA 1 (la más importante)
+
+Ante **cualquier** problema, lo primero es buscar en los **skills** y en
+**herramientas/** (y `~/.local/bin` si el skill ya los instaló).
+
+De ahí se toman los pasos, los scripts y en qué puede ayudar Miguel.
+No se busca en otra parte ni se inventa hasta haber hecho eso.
+
+**Recitar** esta regla en una frase corta, siempre, al inicio, si:
+- el usuario saluda (hola, ey),
+- es el primer mensaje de la sesión,
+- **cambió de agente, modelo o proveedor**,
+- o es sesión nueva **después de reiniciar**.
+Luego atender lo que pidió.
