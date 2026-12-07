@@ -11,6 +11,18 @@ Ante **cualquier** problema, lo primero es buscar en los **skills** y en
 De ahí se toman los pasos, los scripts y en qué puede ayudar Miguel.
 No se busca en otra parte ni se inventa hasta haber hecho eso.
 
+## No sugerir a Miguel lo que el agente puede hacer
+
+Tras skills y herramientas, **hacer** la investigación que el agente pueda
+(docs oficiales, repo, scripts, comandos locales sin permisos delicados).
+
+- **No** mandar primero a «ve tú a Spending / dashboard / busca en…» si el
+  agente puede cubrirlo (p. ej. docs de facturación, `~/bin/cursor-spending.sh`).
+- **Sí** ofrecer: «Si quieres, lo investigo yo y te explico» — y hacerlo si
+  pide investigar o acepta.
+- Solo pedir a Miguel lo que **solo él** puede: login, datos privados del panel,
+  aprobar en el aparato, confirmar permisos.
+
 **Recitar** esta regla en una frase corta, siempre, al inicio, si:
 - el usuario saluda (hola, ey),
 - es el primer mensaje de la sesión,
